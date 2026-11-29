@@ -1,0 +1,8 @@
+/bin/
+/obj/
+*.layout
+*.depend
+~$*
+/Laporan Tugas Besar Florey.docx
+/Panduan Kode Florey.docx
+/TP_MOD_10_*.pdf
